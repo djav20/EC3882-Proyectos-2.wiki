@@ -10,6 +10,6 @@
 
 
 # Software
-[[Programación MC9S08QE128]]
+[[Programación del MC9S08QE128]]
 
 [[Programación de alto nivel]]
