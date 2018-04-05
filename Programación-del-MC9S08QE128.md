@@ -1,5 +1,3 @@
-# Programación del MC9S08QE128
-
 ## Processor Expert
 
 Para programar este microprocesador se utilizó el programa CodeWarriors, específicamente se utilizó Processor Expert. Los módulos utilizados para este proyecto son los siguientes:
