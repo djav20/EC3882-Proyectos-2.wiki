@@ -2,7 +2,7 @@
 
 El esquema general de comunicación e interfaz alto nivel es el siguiente:
 
-[[]]
+[[/images/esquemaalto.png]]
 
 Como podemos observar, tenemos una comunicación serial entre el DEMOQE128 y la computadora que corre el servidor web / lectura de serial. A través de Wi-Fi se puede acceder al servidor web y se podrán ver la interfaz del juego y la interfaz del teléfono.
 
@@ -10,7 +10,7 @@ Al leer los canales enviados por comunicación serial, decodificamos el protocol
 
 ## Node.js
 
-[[]]
+[[/images/nodejs.png]]
 
 Para la programación de alto nivel se utilizó el framework Node.js, que permite trabajar con JavaScript fuera de un navegador. Con este framework y ciertos módulos de NPM se logró implementar un servidor web que corría el juego al entrar al servidor a través de un navegador.
 
@@ -24,7 +24,7 @@ Para la programación de alto nivel se utilizó el framework Node.js, que permit
 
 ## P5.js
 
-[[]]
+[[/images/p5.png]]
 
 Es una librería para pintar de manera sencilla sobre el canvas de un navegador web. Esta librería es la adaptación de Processing a JavaScript y navegadores web.
 Con ella se implementaron todas las animaciones de nuestro proyecto. Además, utilizando vectores de esta misma librería se realizaron las físicas correspondientes al frenado y aceleración del automóvil.
