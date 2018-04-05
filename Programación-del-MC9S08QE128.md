@@ -21,6 +21,8 @@ Toda la configuración de estos módulos puede ser observada importando el proye
 Ya que la información del ADC es de 12 bits, se necesitaba mas de un byte para poder enviarla por serial, por lo tanto se decidió separar los bits del ADC de la siguiente manera:
 
 [[/images/protocolo.png]|alt=Protocolo para un canal.]
+[[/images/protocolo.png]]
+[[/images/protocolo.png|align=center]]
 
 De esta forma, y decidiendo que los primeros bits de cada byte siempre serían 0, se utilizaron los dos bits restantes del byte 1 para colocar los bits de los sensores digitales.
 
