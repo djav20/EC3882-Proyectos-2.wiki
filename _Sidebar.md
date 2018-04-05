@@ -3,14 +3,13 @@
 
 # Hardware
 [[Fuentes]]
+
 [[Adquisición de señales]]
-      [[Canal analógico]]
-      [[Canal digital]]
+
 [[Sensores]]
-    [[Sensor de efecto Hall]]
-    [[Fotoresistencia]]
-    [[Potenciómetro]]
-    [[Giroscopio/Acelerómetro MPU6050]]
+
 
 # Software
-[[Test]]
+[[Programación MC9S08QE128]]
+
+[[Programación de alto nivel]]
