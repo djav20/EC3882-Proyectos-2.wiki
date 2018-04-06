@@ -1,6 +1,6 @@
 ## MPU6050
 
-[[images/mpu.png|width=200px]]
+[[images/mpu.png|width=220px]]
 
 Este sensor es un giroscopio y acelerómetro cuya data es obtenida mediante I2C. Para este proyectó solo se utilizaron los ejes del acelerómetro para obtener el ángulo del sensor, específicamente el ángulo "roll". A continuación una ilustración de los ángulos que se pueden medir con este sensor:
 
@@ -12,21 +12,21 @@ En nuestor proyecto, este sensor se colocó en una estructura de madera, simulan
 
 A continuación las especificaciones eléctricas del sensor:
 
-[[link-text|https://store.invensense.com/datasheets/invensense/MPU-6050_DataSheet_V3%204.pdf]]
+[[Datasheet MPU6050|https://store.invensense.com/datasheets/invensense/MPU-6050_DataSheet_V3%204.pdf]]
 
 Y la configuración y utilidad de los registros:
 
-[[link-text|https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf]]
+[[Registros MPU6050|https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf]]
 
 
 ## Sensor de efecto Hall
 
-[[images/hall.jpg|width=200px]]
+[[images/hall.jpg|width=250px]]
 
 ## Fotoresistencia
 
-[[images/fotoresistencia.jpg|width=200px]]
+[[images/fotoresistencia.jpg|width=250px]]
 
 ## Potenciómetro
 
-[[images/potenciometro.jpg|width=200px]]
+[[images/potenciometro.jpg|width=250px]]
