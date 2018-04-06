@@ -1,6 +1,6 @@
 ## MPU6050
 
-[[images/mpu.png]]
+[[images/mpu.png|width=200px]]
 
 Este sensor es un giroscopio y acelerómetro cuya data es obtenida mediante I2C. Para este proyectó solo se utilizaron los ejes del acelerómetro para obtener el ángulo del sensor, específicamente el ángulo "roll". A continuación una ilustración de los ángulos que se pueden medir con este sensor:
 
@@ -21,12 +21,12 @@ Y la configuración y utilidad de los registros:
 
 ## Sensor de efecto Hall
 
-[[images/hall.jpg]]
+[[images/hall.jpg|width=200px]]
 
 ## Fotoresistencia
 
-[[images/fotoresistencia.jpg]]
+[[images/fotoresistencia.jpg|width=200px]]
 
 ## Potenciómetro
 
-[[images/potenciometro.jpg]]
+[[images/potenciometro.jpg|width=200px]]
