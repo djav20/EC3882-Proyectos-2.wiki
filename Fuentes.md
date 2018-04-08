@@ -33,4 +33,10 @@ R2 = 240 ohm
 Para ver más información acerca del LM317 puede ingresar al siguiente link [Datasheed LM317](http://www.ti.com/lit/ds/symlink/lm317.pdf)
 
 # **Montaje del circuito**
-(Tomar imagenes)
+En la siguiente imagen podemos observar el montaje completo del circuito y los voltajes de salida obtenidos en la simulación de Multisim, tenemos que el diodo led y la resistencia de 330 ohms que le sirve de protección son solo para corroborar el buen funcionamiento del regulador de 5 voltios en el montaje real.
+
+[[/images/Montaje_reguladores.png]]
+
+El montaje físico fue realizado en un protoboard, el cable amarillo es la salida de 3 voltios y el naranja la salida de 5 voltios.
+
+[[/images/Montaje_reguladores_proto.png]]
