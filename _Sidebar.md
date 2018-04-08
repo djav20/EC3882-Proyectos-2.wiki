@@ -1,6 +1,9 @@
 # Descripción
 [[Home]]
 
+[[Diagramas de flujo]]
+
+
 # Hardware
 [[Fuentes]]
 
