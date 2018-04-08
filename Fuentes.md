@@ -25,10 +25,14 @@ En la siguiente imagen tenemos el diagrama del montaje de la familia LM2940, los
 Para la implementación de esta fuente usamos el circuito integrado LM317. El circuito integrado LM317 es un regulador de voltaje positivo ajustable fabricado por Texas Instrument, capaz de suministrar 1.5 A entre un rango de 1.25 V a 37 V, tiene una regulación de línea del 0.01%y una regulación de carga de 0.1%, incluye un limitador de corriente, y protección de sobrecalentamiento térmico.
 
 En la siguiente imagen podremos ver el empaquetado del circuito integrado y su circuito de configuración, para el cual usamos capacitores electrolíticos y resistencias cuyos valores son:
-C1 = 10 uF
-C2 = 10 uF
-R1 = 350 ohm
-R2 = 240 ohm
+
+  | Componente |    Valor   |
+  | ---------- | ----------:|
+  |     C1     |    10uF    |
+  |     C2     |    10uF    |
+  |     R1     |   350 ohm  |
+  |     R2     |   240 ohm  |
+
 [[/images/Configuracion_LM317.png]]
 Para ver más información acerca del LM317 puede ingresar al siguiente link [Datasheed LM317](http://www.ti.com/lit/ds/symlink/lm317.pdf)
 
