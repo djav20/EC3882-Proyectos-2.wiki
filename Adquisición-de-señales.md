@@ -39,3 +39,8 @@ En la siguiente imagen podemos obaservar el montaje realizado en el protoboard
 [[/images/Motaje_canal.proto.png]]
 
 # Conexiones con el módulo DEMOQE
+
+Para la conexiones con la plataforma DEMOQE conectamos el cable con los pines al protoboard como se muestra en la siguiente imagen, notese que el conector esta al reves que como se muestra en diagrama de los pines (imagen de la derecha), por lo tanto el pin 1 corresponde al pin de la esquina inferior derecha.
+
+[[/images/Protoboard.png]]
+[[/images/configuracion_pines_demoqe.png]]
