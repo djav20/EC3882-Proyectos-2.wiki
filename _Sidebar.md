@@ -1,8 +1,6 @@
 # Descripción
 [[Home]]
 
-[[Diagramas de flujo]]
-
 
 # Hardware
 [[Fuentes]]
@@ -12,7 +10,17 @@
 [[Sensores]]
 
 
-# Software
+# Firmware
+
+[[Diagrama de flujo MC9S08QE128]]
+
 [[Programación del MC9S08QE128]]
+
+
+# Software
+
+[[Diagrama de flujo servidor]]
+
+[[Diagrama de flujo cliente]]
 
 [[Programación de alto nivel]]
