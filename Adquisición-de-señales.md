@@ -37,3 +37,5 @@ Nótese que en la simulación se usó un voltaje de entrada de 8 voltios, para s
 En la siguiente imagen podemos obaservar el montaje realizado en el protoboard
 
 [[/images/Motaje_canal.proto.png]]
+
+# Conexiones con el módulo DEMOQE
