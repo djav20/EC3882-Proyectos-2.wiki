@@ -43,4 +43,10 @@ Nuestro filtro es de N = 25, y se implementó con un condicional, donde filterCo
 
 ## Archivo
 
-El archivo que contiene todo lo previamente explicado se encuentre en el siguiente enlace: [server.js](https://github.com/djav20/EC3882-Proyectos-2/blob/master/Juego%20automovil/server.js)
+Los archivos principales que contienen el código de lo previamente explicado son los siguientes:
+
+### [Servidor](https://github.com/djav20/EC3882-Proyectos-2/blob/master/Juego%20automovil/server.js)
+
+### [Cliente Juego](https://github.com/djav20/EC3882-Proyectos-2/blob/master/Juego%20automovil/public/assets/js/game/client.js)
+
+### [Cliente Teléfono](https://github.com/djav20/EC3882-Proyectos-2/blob/master/Juego%20automovil/public/assets/js/phone/phone.js)
