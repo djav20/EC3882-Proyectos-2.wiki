@@ -40,3 +40,7 @@ Nuestro filtro es de N = 25, y se implementó con un condicional, donde filterCo
     filterSum /= 25;
   }
 ```
+
+## Archivo
+
+El archivo que contiene todo lo previamente explicado se encuentre en el siguiente enlace: [server.js](https://github.com/djav20/EC3882-Proyectos-2/blob/master/Juego%20automovil/server.js)
