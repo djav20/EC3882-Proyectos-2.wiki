@@ -12,7 +12,8 @@ Para programar este microprocesador se utilizó el programa CodeWarriors, espec�
 
 - InternalI2C: La comunicación I2C con el MPU6050 se realizó a través de este módulo.
 
-Toda la configuración de estos módulos puede ser observada importando el proyecto situado en /DemoQE.
+Toda la configuración de estos módulos puede ser observada importando el proyecto situado en /DemoQE y el archivo principal del firmware se puede encontrar en el siguiente enlace: [main.c](https://github.com/djav20/EC3882-Proyectos-2/blob/master/DemoQE/main.c)
+
 
 ## Protocolo de comunicación
 
