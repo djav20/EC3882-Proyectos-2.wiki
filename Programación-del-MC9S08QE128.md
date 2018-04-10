@@ -12,8 +12,7 @@ Para programar este microprocesador se utilizó el programa CodeWarriors, espec�
 
 - InternalI2C: La comunicación I2C con el MPU6050 se realizó a través de este módulo.
 
-Toda la configuración de estos módulos puede ser observada importando el proyecto situado en /DemoQE y el archivo principal del firmware se puede encontrar en el siguiente enlace: [main.c](https://github.com/djav20/EC3882-Proyectos-2/blob/master/DemoQE/main.c)
-
+Toda la configuración de estos módulos puede ser observada importando el proyecto situado en /DemoQE y el archivo principal del firmware se puede encontrar al final de esta página.
 
 ## Protocolo de comunicación
 
@@ -26,3 +25,9 @@ De esta forma, y decidiendo que los primeros bits de cada byte siempre serían 0
 Ya que contabamos con dos variables de 12 bits, necesitabamos al menos dos canales para enviar la información correctamente. También necesitabamos una cabecera para indicar al alto nivel cuando empezaba la trasmisión de datos. Con esto, el protocolo tomó la siguiente forma:
 
 [[/images/protocolo2.png]]
+
+## Archivos
+
+En el siguiente enlace podrán encontrar el archivo principal del firmware y, en esa misma carpeta, podrán encontrar los archivos que contienen las funciones necesarias para su funcionamiento:
+
+### [main.c](https://github.com/djav20/EC3882-Proyectos-2/blob/master/DemoQE/main.c)
